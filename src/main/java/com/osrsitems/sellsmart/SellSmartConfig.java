@@ -80,8 +80,7 @@ public interface SellSmartConfig extends Config
 	@ConfigItem(
 		keyName = "webhookUrl",
 		name = "Discord webhook URL",
-		description = "Optional. Your own Discord webhook: when you open your bank, new ideas are posted there"
-			+ " (item name, action and gp only). Leave empty to turn off.",
+		description = "Your own Discord webhook for new ideas when you open your bank. Leave empty to turn off.",
 		secret = true,
 		position = 7
 	)

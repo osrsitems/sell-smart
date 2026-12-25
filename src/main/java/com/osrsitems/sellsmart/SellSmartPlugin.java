@@ -58,7 +58,7 @@ import okhttp3.Response;
 @Slf4j
 @PluginDescriptor(
 	name = "Sell Smart",
-	description = "Shows when your potions, item sets and ornamented items sell for more decanted, packed, unpacked or taken apart, after GE tax",
+	description = "Shows when your potions, item sets and ornamented items sell for more in another form, after GE tax",
 	tags = {"ge", "grand exchange", "sell", "decant", "potion", "set", "tax", "price", "ornament"}
 )
 public class SellSmartPlugin extends Plugin
